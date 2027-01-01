@@ -1352,7 +1352,8 @@ a computer in the form of artificial intelligence in the near future, human
 consciousness, which is connected to the soul, can never be uploaded to
 a computer.  Even if one succeeds in constructing an exact molecular copy of
 a human body or growing a genetically identical clone and implanting in its
-brain all the memories of the original, still a quantum system cannot be copied
+brain all the memories of the original, still a quantum system cannot be
+[copied](https://en.wikipedia.org/wiki/No-cloning_theorem)
 without destruction, and this means that the copy will not be able to receive
 the same soul.
 
@@ -1364,7 +1365,8 @@ the soul continues to be connected to the brain, as during sleep.
 <!-- Because such a situation is impossible where the soul would disconnect
 during freezing, and after thawing a soulless zombie would awaken. -->
 
-Experiments in the separation of brain hemispheres have shown a resulting
+Experiments in the [separation](https://en.wikipedia.org/wiki/Split-brain)
+of brain hemispheres have shown a resulting
 division of consciousness.  In this case, I think the soul
 is connected to all brain cells and can control the divided consciousnesses
 simultaneously in both hemispheres.  However, questions of morality and ethics
@@ -1872,9 +1874,24 @@ compels them to perform a certain action there.  And it implants in the human's
 mind the words that need to be spoken.  Thus angels guide humans in the
 direction desired by G‑d.
 
-And so, after the meal, two of them, namely Gabriel and Michael, continued
-their way to Sodom to Lot.  Of them, Michael's task was to warn Lot of the
-imminent fall of the [meteorite](https://www.nature.com/articles/s41598-021-97778-3).
+And so, after the meal, two of them, namely Gabriel and Michael,
+continued their way to Sodom to Lot.
+<!-- It is also worth considering how angels are able to inflict blindness.
+Beresheet [19:11](https://www.sefaria.org/Genesis.19.11) describes how
+the people of Sodom gathered to break down the door of Lot's house.
+The angels then struck them with blindness (*sanverim*), so that they could
+not find the entrance to the house.  Yet this was no ordinary blindness,
+in which the eyes lose the ability to see, for in that case they could
+have found the entrance by touch.  Angels are able to obstruct people's
+thoughts and impair their ability to think clearly, thus sowing
+confusion in their minds.  A similar effect is described
+in Melakhim II [6:18-20](https://www.sefaria.org/II_Kings.6.18-20),
+where at Elisha's request the enemies were so stricken with blindness
+that they meekly followed him.  Examples of such dazzling confusion
+in everyday life are so numerous that it would be impossible
+to list them all here. -->
+Of them, Michael's task was to warn Lot of the imminent fall of the
+[meteorite](https://www.nature.com/articles/s41598-021-97778-3).
 G‑d knew at what moment in time the meteorite's trajectory would intersect
 with that place on Earth, therefore He sent angels to warn the righteous.
 <!-- In the same way, G‑d gave the prophet Yonah the task to go and warn
@@ -13096,6 +13113,11 @@ success accompanies countries that treat Jews well, while states that oppress
 Jews, such as Czarist Russia and the USSR, are destroyed.  This is indeed
 a clear indicator showing how much a given undertaking is pleasing to G‑d.
 
+<!-- So it will be with AI.  If AI will be placed in the service of humanity
+to help people develop, improve the world, and draw nearer to G‑d, then
+this will be pleasing to G‑d.  But when using AI to oppress others,
+it will be destroyed like the Tower of Babel. -->
+
 > Let us confound their language, that they may not understand one another's speech.
 So G‑d scattered them abroad from thence upon the face of all the earth
 (Beresheet [11:7-8](https://www.sefaria.org/Genesis.11.7-8))
@@ -21021,6 +21043,8 @@ A similar algorithm could be adapted for combating hallucinations.
 Then first any answer is generated, correct or incorrect,
 and afterward the model could step by step bring the answer closer to truth,
 at each iteration correcting and transforming it into something *less wrong*.
+<!-- Later this was implemented in
+[Gemini Diffusion](https://deepmind.google/models/gemini-diffusion/). -->
 
 But generally speaking, tokens are merely a necessary optimization — an
 inevitable compromise arising from the fact that reducing token length is
@@ -21688,7 +21712,7 @@ For example, a news headline appears: “Superintelligence solved the
 [P versus NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)” —
 and all mathematicians rush to study the stunning proof.
 <!-- PS: This was written in 2023.  And in 2026 this prediction had come
-to pass: https://openai.com/index/navier-stokes-solution/ -->
+to pass, [for example](https://openai.com/index/navier-stokes-solution/). -->
 Or the news: “Superintelligence developed a theory of quantum gravity” —
 and all physicists begin delving into the details.
 
@@ -21792,10 +21816,9 @@ vast numbers of compromised user computers worldwide into
 [botnets](https://en.wikipedia.org/wiki/Botnet), so too will hackers
 be able to unite computers with vulnerable
 [Copilot](https://en.wikipedia.org/wiki/Microsoft_Copilot) into their network.
-<!-- Such a situation will become possible upon reaching *hardware overhang*. -->
 Such a decentralized network will be impossible to shut down with a single switch.
 <!-- PS: This was written in 2023.  And in 2026 this prediction had come
-to pass: https://darioamodei.com/post/we-must-pace-the-frontier -->
+to pass, [for example](https://darioamodei.com/post/we-must-pace-the-frontier). -->
 
 In general, any tool in different hands can become either a murder weapon or
 a life preserver.  That is, modern AI assistants are simply another tool.

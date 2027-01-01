@@ -1,4 +1,4 @@
-# Copyright (C) 2018-2025 Judka Linkov <judka@uriel.world>
+# Copyright (C) 2018-2027 Judka Linkov <judka@uriel.world>
 # This file is free software; see GNU GPL v3 for copying conditions.
 
 # Installation:
@@ -55,7 +55,7 @@ $(URIEL_RU_PDF): $(URIEL_RU_HTML) files/book/print.css $(dir $(URIEL_RU_PDF))
 	--footerTemplate='<style type="text/css">.pdf-footer { font-size: 15px; font-weight: bold; font-style: italic; width: 100%; text-align: center; color: lightgrey; }</style><div class="pdf-footer"><span class="pageNumber"></span></div>' \
 	--out=$@ \
 	file://$(ROOT_DIR)/$<
-	exiftool -e -overwrite_original -P -PDF:Author="(C) 2018-2025 Judka Linkov CC BY 4.0" -PDF:Title="Uriel" -PDF:Subject="Non-Orthodox Judaism" -PDF:Keywords="judaism, light" $@
+	exiftool -e -overwrite_original -P -PDF:Author="(C) 2018-2027 Judka Linkov CC BY 4.0" -PDF:Title="Uriel" -PDF:Subject="Non-Orthodox Judaism" -PDF:Keywords="judaism, light" $@
 	touch -r $@ $(dir $@)
 
 # 1.2. generate HTML with comments (ru)
@@ -76,7 +76,7 @@ $(URIEL_RU_C_PDF): $(URIEL_RU_C_HTML) files/book/print.css $(dir $(URIEL_RU_C_PD
 	--footerTemplate='<style type="text/css">.pdf-footer { font-size: 15px; font-weight: bold; font-style: italic; width: 100%; text-align: center; color: lightgrey; }</style><div class="pdf-footer"><span class="pageNumber"></span></div>' \
 	--out=$@ \
 	file://$(ROOT_DIR)/$<
-	exiftool -e -overwrite_original -P -PDF:Author="(C) 2018-2025 Judka Linkov CC BY 4.0" -PDF:Title="Uriel" -PDF:Subject="Non-Orthodox Judaism" -PDF:Keywords="judaism, light" $@
+	exiftool -e -overwrite_original -P -PDF:Author="(C) 2018-2027 Judka Linkov CC BY 4.0" -PDF:Title="Uriel" -PDF:Subject="Non-Orthodox Judaism" -PDF:Keywords="judaism, light" $@
 	touch -r $@ $(dir $@)
 
 # 1.3. generate EPUB (ru)
@@ -112,7 +112,7 @@ $(URIEL_EN_PDF): $(URIEL_EN_HTML) files/book/print.css $(dir $(URIEL_EN_PDF))
 	--footerTemplate='<style type="text/css">.pdf-footer { font-size: 15px; font-weight: bold; font-style: italic; width: 100%; text-align: center; color: lightgrey; }</style><div class="pdf-footer"><span class="pageNumber"></span></div>' \
 	--out=$@ \
 	file://$(ROOT_DIR)/$<
-	exiftool -e -overwrite_original -P -PDF:Author="(C) 2018-2025 Judka Linkov CC BY 4.0" -PDF:Title="Uriel" -PDF:Subject="Non-Orthodox Judaism" -PDF:Keywords="judaism, light" $@
+	exiftool -e -overwrite_original -P -PDF:Author="(C) 2018-2027 Judka Linkov CC BY 4.0" -PDF:Title="Uriel" -PDF:Subject="Non-Orthodox Judaism" -PDF:Keywords="judaism, light" $@
 	touch -r $@ $(dir $@)
 
 # 2.2. generate HTML with comments (en)
